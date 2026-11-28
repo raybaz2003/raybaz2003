@@ -5,6 +5,7 @@ computing. I work on architecture-aware sparse recovery: designing, implementing
 algorithms in C, CUDA and Python on CPUs and GPUs. Based in Brussels, Belgium.
 
 **Languages:** C/C++ · CUDA · Python · Java · SQL · MATLAB
+
 **Tools:** Linux/Bash · Git · Docker · OpenMP · cuBLAS/cuSOLVER · Nsight · PostgreSQL · NumPy/SciPy
 
 ## Projects
